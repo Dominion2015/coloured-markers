@@ -1,0 +1,65 @@
+.marker {
+    /*background-color: rgb(231, 91, 67); */
+    width: 400px;
+    height: 50px;
+    margin: 10px auto;
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+
+}
+
+body {
+background-image: url(./images/bear.jpg);
+background-size: cover;
+}
+
+.red {
+    background: linear-gradient(
+    rgb(122, 75, 14) 0%,
+    rgb(245, 62, 113) 50%,
+    rgb(162, 27, 27) 100%
+    );
+    box-shadow: 0 0 20px 0 rgba(83, 14, 13, 0.8);
+}
+
+.green {
+    background: linear-gradient(
+    #55680d 0%,
+    #71f53e 50%,
+    #116c31 100%
+    );
+    box-shadow: 0 0 20px hex( 3B, 7E, 20)
+}
+
+.blue {
+    background: linear-gradient(
+        hsl(186, 76%, 16%) 0%,
+        hsl(223, 90%, 60%) 50%,
+        hsl(240, 56%, 42%) 100%
+    );
+    box-shadow:  0 0 5px blue;
+}
+
+.sleeve {
+    width: 300px;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 50%);
+    opacity: 0.5;
+  border-left: 10px double rgba(0, 0, 0, 75%)
+}
+
+.cap {
+    width: 60px;
+    height: 50px;
+}
+
+.sleeve, .cap {
+    display: inline-block;
+}
+
+.container{
+    padding: 10px 0;
+}
